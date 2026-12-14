@@ -12,6 +12,7 @@ Read this first, then follow it.
 - `index.html`: all page content and sections.
 - `styles.css`: all styling. Colors are CSS variables at the top (`--green`, `--green-deep`, `--accent` gold, `--mint`).
 - `main.js`: header menu highlighting, the "Now serving ___" town rotator, fade-in on scroll, the service area map, and the ZIP/town checker. The town list, ZIP list, and coverage outline are data at the top of this file.
+- `images/van.jpg`: photo of Rod's van, shown beside his quote, no caption (GPS and other photo data removed). A recreation of the van lettering was tried twice (web fonts, then lifting it from the photo) and rejected, so keep the original logo.
 - `images/logo.jpg`: Rod's logo (small, 430px wide; ask for a larger version if one turns up). `images/rod.jpg`: his headshot (180x180, only good at small sizes).
 
 ## Business facts (verified, do not change without being told)

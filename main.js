@@ -98,7 +98,7 @@ var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
 /* ===== 3. Fade-in on scroll ===== */
 (function () {
   if (reduceMotion || !('IntersectionObserver' in window)) return;
-  var items = document.querySelectorAll('.service, .step, .review, .promise, .map-wrap, .area-side');
+  var items = document.querySelectorAll('.service, .step, .review, .promise, .van-photo, .map-wrap, .area-side');
   var io = new IntersectionObserver(function (entries) {
     entries.forEach(function (entry) {
       if (entry.isIntersecting) {

@@ -639,3 +639,26 @@ h3 { font-size: 1.1rem; font-weight: 700; }
   html { scroll-behavior: auto; }
   .town-pin-big span { animation: none; }
 }
+
+/* ---------- Van photo + Rod's promise ---------- */
+.promise-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+.promise-grid .promise { max-width: none; text-align: left; }
+.promise-grid .quote-mark { margin: 0 0 12px; }
+.van-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+}
+
+@media (max-width: 900px) {
+  .promise-grid { grid-template-columns: 1fr; gap: 32px; }
+}
+.btn { white-space: nowrap; }
+.brand { flex-shrink: 1; min-width: 0; }
+.brand img { max-width: 100%; }
