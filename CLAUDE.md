@@ -43,6 +43,7 @@ Read this first, then follow it.
 2. Preview: run `python -m http.server 8765 --bind 127.0.0.1` in this folder and open http://127.0.0.1:8765/. Check both a desktop and a phone-width view. Stop the server when you're done.
 3. Show him what changed, and **ask before pushing**. A push goes live on the public site.
 4. Commit with a short plain message and push to `main`.
+   - **Before every push that changes `styles.css` or `main.js`, bump the `?v=` number** on their links in `index.html` (for example `styles.css?v=2` to `?v=3`). GitHub Pages lets browsers cache files for 10 minutes. Without the bump, a visitor can get the new page with the old stylesheet, which breaks the layout (oversized images and icons).
 
 **Git identity:** commits must use `H2Coty <H2Coty@users.noreply.github.com>`, set in this repo's local git config. Never use a work email: the repo is public.
 - On the laptop, the remote URL includes `H2Coty@` because Windows Credential Manager also stores a different (work) GitHub account. A plain URL fails with a 403.
