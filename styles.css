@@ -682,10 +682,26 @@ h3 { font-size: 1.1rem; font-weight: 700; }
 @media (max-width: 640px) {
   .mobile-call {
     transform: translateY(calc(100% + 24px));
-    transition: transform 0.3s ease;
+    opacity: 0;
+    visibility: hidden;
+    transition: transform 0.3s ease, opacity 0.3s ease, visibility 0s linear 0.3s;
   }
-  .mobile-call.show { transform: none; }
+  .mobile-call.show {
+    transform: none;
+    opacity: 1;
+    visibility: visible;
+    transition: transform 0.3s ease, opacity 0.3s ease, visibility 0s;
+  }
 }
 @media (max-width: 640px) and (prefers-reduced-motion: reduce) {
   .mobile-call { transition: none; }
+}
+
+/* ---------- "Now serving" pill: steady width, one line ---------- */
+.town-rotator { text-align: left; }
+.link-short { display: none; }
+@media (max-width: 640px) {
+  .serving { flex-wrap: nowrap; white-space: nowrap; font-size: 0.95rem; gap: 8px; }
+  .link-long { display: none; }
+  .link-short { display: inline; }
 }
