@@ -662,3 +662,30 @@ h3 { font-size: 1.1rem; font-weight: 700; }
 .btn { white-space: nowrap; }
 .brand { flex-shrink: 1; min-width: 0; }
 .brand img { max-width: 100%; }
+
+/* ---------- Owner card: appointment note ---------- */
+.owner-note {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: var(--mint);
+  color: var(--green);
+  font-weight: 600;
+  font-size: 0.98rem;
+  line-height: 1.4;
+}
+.owner-note svg { width: 22px; height: 22px; fill: var(--green-text); flex-shrink: 0; }
+
+/* ---------- Sticky phone call bar: slides in only after the hero call button scrolls away ---------- */
+@media (max-width: 640px) {
+  .mobile-call {
+    transform: translateY(calc(100% + 24px));
+    transition: transform 0.3s ease;
+  }
+  .mobile-call.show { transform: none; }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: reduce) {
+  .mobile-call { transition: none; }
+}

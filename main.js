@@ -221,5 +221,18 @@ document.querySelectorAll('#town-chips button').forEach(function (btn) {
   });
 })();
 
+/* ===== Sticky call bar (phones): hidden while the hero call button is visible ===== */
+(function () {
+  var bar = document.querySelector('.mobile-call');
+  var heroCall = document.getElementById('hero-call');
+  if (!bar) return;
+  if (!heroCall || !('IntersectionObserver' in window)) { bar.classList.add('show'); return; }
+  new IntersectionObserver(function (entries) {
+    // Show the bar once the hero button has scrolled off the top of the screen
+    var e = entries[0];
+    bar.classList.toggle('show', !e.isIntersecting && e.boundingClientRect.top < 0);
+  }).observe(heroCall);
+})();
+
 /* ===== Footer year ===== */
 document.getElementById('year').textContent = new Date().getFullYear();
