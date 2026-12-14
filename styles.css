@@ -697,11 +697,12 @@ h3 { font-size: 1.1rem; font-weight: 700; }
   .mobile-call { transition: none; }
 }
 
-/* ---------- "Now serving" pill: steady width, one line ---------- */
-.town-rotator { text-align: left; }
-.link-short { display: none; }
-@media (max-width: 640px) {
-  .serving { flex-wrap: nowrap; white-space: nowrap; font-size: 0.95rem; gap: 8px; }
-  .link-long { display: none; }
-  .link-short { display: inline; }
+/* ---------- "Now serving" pill with the map link on its own line ---------- */
+.serving-wrap { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; margin-top: 22px; }
+.serving-wrap .serving { margin-top: 0; white-space: nowrap; }
+.serving-wrap .serving-link {
+  padding-left: 14px;
+  font-size: 0.95rem;
+  text-decoration: none;
 }
+.serving-wrap .serving-link:hover { text-decoration: underline; }

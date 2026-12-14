@@ -86,15 +86,6 @@ var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
   var names = Object.keys(TOWNS);
   var i = 0;
 
-  // Reserve room for the longest town name so the pill doesn't change size
-  var probe = el.cloneNode();
-  probe.removeAttribute('id');
-  probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap';
-  el.parentNode.appendChild(probe);
-  var widest = 0;
-  names.forEach(function (n) { probe.textContent = n; widest = Math.max(widest, probe.offsetWidth); });
-  probe.remove();
-  el.style.minWidth = Math.ceil(widest) + 'px';
 
   setInterval(function () {
     el.classList.add('out');
