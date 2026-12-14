@@ -56,3 +56,8 @@ Ranked by likely business impact:
 6. Model and serial tag finder (where the tag is on each appliance).
 
 Off-site, planned with Rod after Christmas: claim his Google Business Profile, leave-behind cards with a QR code to his Google review page, and a custom domain (about $12 a year), pointed at GitHub Pages.
+
+## Icons and link preview
+- `images/favicon.svg` is the tab icon (gold "A" on green). `images/apple-touch-icon.png` (180x180) is the phone home-screen version.
+- `images/share-card.png` (1200x630) is the preview card shown when the link is texted or shared. The `og:` tags in `<head>` point to it by full URL. **Update those URLs if the site moves to a custom domain.**
+- To regenerate: edit `images/source/og-card.html` or `icon.html`, then screenshot with headless Edge (`--window-size=1200,630` for the card). Headless Edge won't make a window narrower than about 500px, so render the icon at 512x512 and scale it down.
