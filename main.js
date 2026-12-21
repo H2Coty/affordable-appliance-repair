@@ -45,6 +45,39 @@ var COVERAGE = [
 
 var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+/* ===== 0. Refresh always starts at the top ===== */
+(function () {
+  // Don't let the browser restore the old scroll position on refresh
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  var isReload = nav && nav.type === 'reload';
+  var toTop = function () {
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  };
+  if (isReload) {
+    toTop();
+    window.addEventListener('load', toTop);
+  }
+
+  // In-page links (menu, "See the service map") scroll smoothly
+  // without adding #section to the address
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    var id = a.getAttribute('href').slice(1);
+    var target = id ? document.getElementById(id) : null;
+    if (!target) return;
+    e.preventDefault();
+    if (id === 'top') {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    } else {
+      target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    }
+  });
+})();
+
 /* ===== 1. Header shadow + menu highlight ===== */
 (function () {
   var header = document.querySelector('.site-header');
