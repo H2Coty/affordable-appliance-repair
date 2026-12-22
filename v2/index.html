@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Keeps Google from listing this preview next to the main site. Remove this line if v2 becomes the main site. -->
+  <meta name="robots" content="noindex">
+  <title>Affordable Appliance Repair | Winston-Salem, NC | (336) 345-6125</title>
+  <meta name="description" content="Refrigerator, washer, dryer, dishwasher, oven, range and garbage disposal repair in Winston-Salem, NC. Samsung, LG, GE and almost every brand. Serving the area since 2019. Call (336) 345-6125.">
+  <!-- Tab icon and phone home-screen icon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <meta name="theme-color" content="#1d4d24">
+
+  <!-- Link preview card (texts, Facebook, etc.). Image must be a full web address.
+       If the site moves to a custom domain, update these URLs. -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://h2coty.github.io/affordable-appliance-repair/">
+  <meta property="og:title" content="Affordable Appliance Repair | Winston-Salem, NC">
+  <meta property="og:description" content="Don't replace it. Repair it. Honest appliance repair across the Winston-Salem area since 2019. Call Rod at (336) 345-6125.">
+  <meta property="og:image" content="https://h2coty.github.io/affordable-appliance-repair/images/share-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Affordable Appliance Repair: Don't replace it. Repair it. (336) 345-6125">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,400..900;1,62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="styles.css?v=7">
+
+  <!-- Tells Google the business details (phone, hours, area) in a format it understands -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Affordable Appliance Repair",
+    "slogan": "Quality Work at Reasonable Rates",
+    "telephone": "+1-336-345-6125",
+    "foundingDate": "2019",
+    "areaServed": ["Winston-Salem, NC", "Clemmons, NC", "Kernersville, NC", "Lewisville, NC", "Pfafftown, NC", "Rural Hall, NC", "King, NC", "Walkertown, NC", "Bermuda Run, NC", "Advance, NC", "Tobaccoville, NC", "Germanton, NC", "Wallburg, NC"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "17:30" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:30", "closes": "11:00" }
+    ],
+    "sameAs": ["https://www.yelp.com/biz/affordable-appliance-repair-winston-salem-2"]
+  }
+  </script>
+
+  <!-- Sets the sky (dawn, day, dusk, night) before the page draws, using real sunrise and
+       sunset times for Winston-Salem. To preview one, add ?sky=night (or dawn, day, dusk)
+       to the end of the address. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var asked = (location.search.match(/[?&]sky=(dawn|day|dusk|night)\b/) || [])[1];
+      if (asked) { root.setAttribute('data-sky', asked); return; }
+      var rad = Math.PI / 180, lat = 36.1, lng = -80.24, now = new Date();
+      var dayNum = Math.floor((now - Date.UTC(now.getUTCFullYear(), 0, 0)) / 864e5);
+      var b = 2 * Math.PI * (dayNum - 81) / 364;
+      var eq = 9.87 * Math.sin(2 * b) - 7.53 * Math.cos(b) - 1.5 * Math.sin(b); // minutes
+      var tilt = 23.45 * rad * Math.sin(b);
+      var half = Math.acos((Math.sin(-0.833 * rad) - Math.sin(lat * rad) * Math.sin(tilt)) / (Math.cos(lat * rad) * Math.cos(tilt))) / rad * 4;
+      var noon = 720 - 4 * lng - eq; // minutes after midnight, UTC
+      var t = now.getUTCHours() * 60 + now.getUTCMinutes();
+      var fromNoon = ((t - noon + 720) % 1440 + 1440) % 1440 - 720; // minutes before (-) or after (+) midday
+      var sky = 'night';
+      if (Math.abs(fromNoon) < half - 50) sky = 'day';
+      else if (Math.abs(fromNoon) < half + 30) sky = fromNoon < 0 ? 'dawn' : 'dusk';
+      root.setAttribute('data-sky', sky);
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <a href="#top" class="brand" aria-label="Affordable Appliance Repair home"><img src="images/logo.jpg" alt="Affordable Appliance Repair: Quality Work at Reasonable Rates" width="430" height="189"></a>
+    <nav class="site-nav" aria-label="Page sections">
+      <a href="#fix">What we fix</a>
+      <a href="#rod">Meet Rod</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#area">Service area</a>
+    </nav>
+    <a href="tel:+13363456125" class="header-call">(336) 345-6125</a>
+  </header>
+
+  <main id="top">
+
+    <!-- ===== Hero: the sky follows the time of day (see the script in <head>) ===== -->
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Don't replace it.<br>Repair it.</h1>
+        <div class="hero-side">
+          <p>Before you spend money on a new appliance, call Rod. Honest, local repair for Winston-Salem area homes since 2019.</p>
+          <a class="panel" id="hero-call" href="tel:+13363456125"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>336-345-6125</a>
+          <p class="status" id="open-status">Mon to Fri 8:30 AM to 5:30 PM, Sat 8:30 to 11:00 AM</p>
+        </div>
+      </div>
+      <div class="scene">
+        <svg class="night-sky" viewBox="0 0 1280 470" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><g fill="#fff"><circle cx="60" cy="40" r="2"/><circle cx="150" cy="96" r="1.5"/><circle cx="238" cy="30" r="2"/><circle cx="470" cy="58" r="1.5"/><circle cx="560" cy="24" r="2"/><circle cx="690" cy="70" r="1.5"/><circle cx="800" cy="28" r="2"/><circle cx="930" cy="62" r="2"/><circle cx="1010" cy="20" r="1.5"/><circle cx="1220" cy="88" r="2"/></g><path transform="translate(-640 -8)" d="M1130 24a34 34 0 1 0 26 56a30 30 0 0 1-26-56z" fill="#f6f1d2"/></svg>
+        <svg viewBox="0 0 1280 470" preserveAspectRatio="xMidYMax slice" aria-hidden="true" class="hills">
+<path d="M0 214C120 196 190 160 262 118C286 104 300 98 312 92L318 62C322 52 332 54 338 47C348 44 356 46 366 41C378 38 388 45 398 45C408 47 415 52 418 60L426 92C446 106 476 124 520 134C560 132 590 122 622 126C700 140 820 190 960 196C1090 200 1180 176 1280 184V470H0Z" class="h1"></path>
+<path d="M316 72L328 63L341 70L356 62L372 69L388 61L403 68L419 62L426 92L412 104L399 95L384 112L368 98L350 110L334 97L312 92Z" class="cliff"></path>
+<path d="M0 262C140 214 280 236 430 250C600 262 720 206 900 204C1060 202 1180 236 1280 222V470H0Z" class="h2"></path>
+<path d="M0 316C180 268 340 292 520 300C740 308 900 262 1280 284V470H0Z" class="h3"></path>
+<path d="M0 372C240 344 500 352 760 356C980 358 1140 346 1280 350V470H0Z" class="h4"></path>
+<g class="h4"><path d="M70 330l22-74 22 74zM104 336l18-58 18 58zM1180 318l24-84 24 84zM1222 324l18-60 18 60z"></path></g>
+<path d="M0 384H1280V470H0Z" class="road"></path><path d="M0 384H1280V389H0Z" class="curb"></path>
+</svg>
+        <div class="van">
+          <div class="van-body">
+            <svg class="van-shadow" viewBox="0 0 1324 566" aria-hidden="true"><path d="M40 478L1240 520Q1345 545 1290 572Q1240 592 1050 578L130 516Q20 505 40 478Z"/></svg>
+            <img class="van-img" src="images/van-cut.webp" alt="Rod's silver Affordable Appliance Repair van, lettered with 336-345-6125" width="1324" height="566">
+            <img class="hub hub-front" src="images/wheel-front.webp" alt="">
+            <img class="hub hub-rear" src="images/wheel-rear.webp" alt="">
+            <svg class="headlight" viewBox="0 0 1324 566" aria-hidden="true"><defs><linearGradient id="beam" x1="1" x2="0"><stop offset="0" stop-color="#fff3b8" stop-opacity=".75"/><stop offset="1" stop-color="#fff3b8" stop-opacity="0"/></linearGradient></defs><path d="M40 246L-620 330L-620 560L36 290Z" fill="url(#beam)"/><ellipse cx="42" cy="262" rx="15" ry="11" fill="#fffbe2"/></svg>
+            <button type="button" class="honk" id="honk" aria-label="Honk the van's horn"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== What we fix. Each button carries its own title and text. ===== -->
+    <section class="fix" id="fix">
+      <div class="wrap">
+        <h2>What's acting up?</h2>
+        <p class="sub">Tap the appliance that's giving you trouble.</p>
+        <div class="appliances">
+          <button type="button" class="appliance" aria-pressed="false" data-title="Refrigerators and freezers" data-text="Not cooling, frosting up, leaking, noisy, or the ice maker quit.">
+            <span>Refrigerator</span>
+            <svg viewBox="0 0 140 210" aria-hidden="true"><path d="M22 14q0-8 8-8h80q8 0 8 8v190H22z" fill="#eef3ee"></path><path d="M100 6h10q8 0 8 8v190h-18z" fill="#c6d3c9"></path><path d="M22 74h96" stroke="#5f7567" stroke-width="3"></path><path d="M33 34v28M33 88v44" stroke="#10241a" stroke-width="5" stroke-linecap="round"></path><rect x="54" y="92" width="30" height="38" rx="4" fill="#10241a"></rect><path d="M60 98h18" stroke="#7be07a" stroke-width="4"></path><g class="drip" fill="#8fd6ff"><path d="M69 142c5 8 7 11 7 15a7 7 0 0 1-14 0c0-4 2-7 7-15z"></path><ellipse cx="69" cy="202" rx="26" ry="4"></ellipse></g><path d="M28 204h12v6H28zM100 204h12v6h-12z" fill="#10241a"></path></svg>
+          </button>
+          <button type="button" class="appliance" aria-pressed="false" data-title="Ovens, ranges, and cooktops" data-text="Burners out, uneven heat, or the oven won't heat up.">
+            <span>Oven or range</span>
+            <svg viewBox="0 0 140 150" aria-hidden="true"><path d="M14 22h112v122H14z" fill="#eef3ee"></path><path d="M108 22h18v122h-18z" fill="#c6d3c9"></path><path d="M10 18h120v8H10z" fill="#10241a"></path><g class="glow" fill="#ff9d3c"><path d="M26 18q4-12 9-4q3-9 8-1q6-5 7 5zM88 18q4-12 9-4q3-9 8-1q6-5 7 5z"></path></g><g fill="#10241a"><circle cx="28" cy="39" r="5"></circle><circle cx="46" cy="39" r="5"></circle><circle cx="94" cy="39" r="5"></circle><circle cx="112" cy="39" r="5"></circle></g><path d="M26 58h88" stroke="#10241a" stroke-width="5" stroke-linecap="round"></path><rect x="26" y="70" width="88" height="50" rx="6" fill="#10241a"></rect><path class="glow" d="M36 108h68v6H36z" fill="#ff9d3c"></path><path d="M36 82h68M36 92h68" stroke="#51685a" stroke-width="2"></path><path d="M20 144h12v6H20zM108 144h12v6h-12z" fill="#10241a"></path></svg>
+          </button>
+          <button type="button" class="appliance" aria-pressed="false" data-title="Garbage disposals" data-text="Humming, jammed, leaking, or not grinding at all.">
+            <span>Garbage disposal</span>
+            <svg viewBox="0 0 140 180" aria-hidden="true"><path d="M72 48V22q0-14 14-14t14 14v6" fill="none" stroke="#c6d3c9" stroke-width="7"></path><path d="M8 46h124v10H8z" fill="#eef3ee"></path><path d="M14 56h112v118H14z" fill="#143a1c"></path><path d="M34 56h72l-6 24H40z" fill="#c6d3c9"></path><g class="shake"><path d="M54 80h32v8H54z" fill="#10241a"></path><rect x="46" y="88" width="48" height="54" rx="10" fill="#eef3ee"></rect><path d="M80 88h4q10 0 10 10v34q0 10-10 10h-4z" fill="#c6d3c9"></path><path d="M46 104h48" stroke="#45b649" stroke-width="6"></path></g><path d="M94 122h14v52" fill="none" stroke="#c6d3c9" stroke-width="8"></path><path d="M14 56v118M126 56v118" stroke="#eef3ee" stroke-width="8"></path><path d="M10 172h120v8H10z" fill="#c6d3c9"></path></svg>
+          </button>
+          <button type="button" class="appliance" aria-pressed="false" data-title="Dishwashers" data-text="Dirty dishes, standing water, leaks, or it won't run.">
+            <span>Dishwasher</span>
+            <svg viewBox="0 0 140 150" aria-hidden="true"><path d="M8 16h124v10H8z" fill="#10241a"></path><path d="M16 26h108v118H16z" fill="#eef3ee"></path><path d="M106 26h18v118h-18z" fill="#c6d3c9"></path><path d="M16 26h108v20H16z" fill="#10241a"></path><path d="M26 36h26" stroke="#7be07a" stroke-width="4"></path><path d="M44 60h52" stroke="#10241a" stroke-width="6" stroke-linecap="round"></path><g class="drip" fill="#8fd6ff"><path d="M40 134h60q6 10 12 14H28q8-6 12-14z"></path><circle cx="48" cy="124" r="5"></circle><circle cx="64" cy="118" r="7"></circle><circle cx="82" cy="125" r="5"></circle></g><path d="M22 144h10v6H22zM108 144h10v6h-10z" fill="#10241a"></path></svg>
+          </button>
+          <button type="button" class="appliance on" aria-pressed="true" data-title="Washers" data-text="Won't drain, won't spin, shaking, or leaking water.">
+            <span>Washer</span>
+            <svg viewBox="0 0 140 150" aria-hidden="true"><g class="shake"><path d="M14 14q0-6 6-6h100q6 0 6 6v130H14z" fill="#eef3ee"></path><path d="M108 8h12q6 0 6 6v130h-18z" fill="#c6d3c9"></path><path d="M14 34h112" stroke="#5f7567" stroke-width="2"></path><circle cx="30" cy="21" r="6" fill="#10241a"></circle><path d="M84 21h28" stroke="#10241a" stroke-width="7"></path><circle cx="68" cy="88" r="42" fill="#5f7567"></circle><circle cx="68" cy="88" r="34" fill="#10241a"></circle><path d="M35 92q11-9 22 0t22 0t22 0a34 34 0 0 1-66 0z" fill="#8fd6ff"></path><path d="M46 72q8-12 20-12" stroke="#ffffff" stroke-width="4" fill="none" stroke-linecap="round"></path><path d="M20 144h12v6H20zM108 144h12v6h-12z" fill="#10241a"></path></g></svg>
+          </button>
+          <button type="button" class="appliance" aria-pressed="false" data-title="Dryers" data-text="No heat, takes forever, won't start, or making noise.">
+            <span>Dryer</span>
+            <svg viewBox="0 0 140 150" aria-hidden="true"><path d="M14 14q0-6 6-6h100q6 0 6 6v130H14z" fill="#eef3ee"></path><path d="M108 8h12q6 0 6 6v130h-18z" fill="#c6d3c9"></path><path d="M14 34h112" stroke="#5f7567" stroke-width="2"></path><circle cx="110" cy="21" r="6" fill="#10241a"></circle><path d="M26 21h28" stroke="#10241a" stroke-width="7"></path><circle cx="68" cy="88" r="42" fill="#c6d3c9"></circle><circle cx="68" cy="88" r="34" fill="#10241a"></circle><g class="spin"><circle cx="68" cy="88" r="33" fill="#10241a"></circle><path d="M46 100q-4-18 12-20q6 12 20 8q14 0 12 14q-20 16-44-2z" fill="#45b649"></path><path d="M60 70q14-10 26 2l-8 12q-12-2-18-14z" fill="#ff9d3c"></path></g><path d="M20 144h12v6H20zM108 144h12v6h-12z" fill="#10241a"></path></svg>
+          </button>
+        </div>
+      </div>
+      <div class="fix-detail">
+        <div class="wrap" aria-live="polite">
+          <div>
+            <p class="fix-title" id="fix-title">Washers</p>
+            <p class="fix-text" id="fix-text">Won't drain, won't spin, shaking, or leaking water.</p>
+          </div>
+          <a class="btn" href="tel:+13363456125"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call Now</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Brands ===== -->
+    <section class="band">
+      <div class="wrap">
+        <p class="brands-label">Brands Rod works on</p>
+        <p class="brands">Samsung, LG, GE, Whirlpool, Maytag, KitchenAid, Frigidaire, Bosch, Kenmore, and almost every other brand out there.</p>
+      </div>
+    </section>
+
+    <!-- ===== Meet Rod ===== -->
+    <section class="band mint" id="rod">
+      <div class="wrap rod">
+        <div class="rod-words">
+          <blockquote>"Don't buy a new appliance unless absolutely necessary."</blockquote>
+          <div class="rod-who">
+            <img src="images/rod.jpg" alt="Rod Coty" width="104" height="104">
+            <p><strong>Rod Coty</strong><br>Owner, fixing appliances since 2019</p>
+          </div>
+          <p>A lot of "dead" appliances just need the right part and someone who knows what to look for. Rod will tell you straight whether a repair makes sense, so you only buy new when you really have to.</p>
+        </div>
+        <div class="hours">
+          <h2>When to call</h2>
+          <dl>
+            <div><dt>Mon to Fri</dt><dd>8:30 AM to 5:30 PM</dd></div>
+            <div><dt>Saturday</dt><dd>8:30 AM to 11:00 AM</dd></div>
+            <div><dt>Sunday</dt><dd>Closed</dd></div>
+          </dl>
+          <p>Available by appointment. Call to schedule a time.</p>
+          <a class="btn btn-dark" href="rod-coty.vcf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4 0-8 2-8 5v1h11.500a6 6 0 0 1 1-5.200A13 13 0 0 0 10 14zm9 0h-2v3h-3v2h3v3h2v-3h3v-2h-3z"/></svg>Save Rod's number</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="band">
+      <div class="wrap">
+        <h2>Simple from the first call</h2>
+        <ol class="steps">
+          <li><strong>Give Rod a call</strong><p>Tell him what's going on and set up a time that works for you.</p></li>
+          <li><strong>He finds the problem</strong><p>Rod comes to your home, diagnoses the issue, and provides an informed suggestion.</p></li>
+          <li><strong>Back up and running</strong><p>Quality work at a reasonable rate, and your appliance gets a new life.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Reviews (real Yelp reviews, lightly trimmed) ===== -->
+    <section class="band green" id="reviews">
+      <div class="wrap">
+        <h2>Five stars from the neighbors</h2>
+        <figure class="review-big">
+          <svg class="stars" width="150" height="28" viewBox="0 0 150 28" role="img" aria-label="5 out of 5 stars" fill="#c5f5c0"><path d="M14 2l3.500 8 8.500.800-6.500 5.700 2 8.500-7.500-4.500-7.500 4.500 2-8.500-6.500-5.700 8.500-.800zM44 2l3.500 8 8.500.800-6.500 5.700 2 8.500-7.500-4.500-7.500 4.500 2-8.500-6.500-5.700 8.500-.800zM74 2l3.500 8 8.500.800-6.500 5.700 2 8.500-7.500-4.500-7.500 4.500 2-8.500-6.500-5.700 8.500-.800zM104 2l3.500 8 8.500.800-6.500 5.700 2 8.500-7.500-4.500-7.500 4.500 2-8.500-6.500-5.700 8.500-.800zM134 2l3.500 8 8.500.800-6.500 5.700 2 8.500-7.500-4.500-7.500 4.500 2-8.500-6.500-5.700 8.500-.800z"></path></svg>
+          <blockquote>"Rod Coty beats all competitors in his pricing, politeness, and professionalism. I was in dire straits with my dryer and he saved me at least $100.00 dollars. For an old unit it has new life."</blockquote>
+          <figcaption>Tom G., Walkertown</figcaption>
+        </figure>
+        <div class="reviews">
+          <figure class="review"><blockquote>"He showed up early, fixed the problem quickly, and charged a reasonable rate. He also was able to fit us in very quickly... We will be calling Rod from now on!"</blockquote><figcaption>Chris T., Winston-Salem</figcaption></figure>
+          <figure class="review"><blockquote>"Received a quick response and a fair price. Mr. Coty came out in less than 24 hours and had my dryer working in short order. Excellent all around."</blockquote><figcaption>Is S., Winston-Salem</figcaption></figure>
+          <figure class="review"><blockquote>"Rod (the owner) was quick to diagnose the defroster on the refrigerator and took time to stay and defrost the unit and get it back in action."</blockquote><figcaption>Ben S.</figcaption></figure>
+          <figure class="review"><blockquote>"Rod was great!! Showed up on time. Very friendly and knowledgeable. Would definitely use Affordable Appliance Repair again!!"</blockquote><figcaption>Charla, Lewisville</figcaption></figure>
+          <figure class="review"><blockquote>"Rod scheduled our repair promptly and provided quick professional service. I highly recommend him."</blockquote><figcaption>Tom R., Pfafftown</figcaption></figure>
+          <a class="review yelp" href="https://www.yelp.com/biz/affordable-appliance-repair-winston-salem-2" target="_blank" rel="noopener">Read more reviews on Yelp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Service area ===== -->
+    <section class="band" id="area">
+      <div class="wrap area">
+        <div class="area-side">
+          <h2>Rod comes to you</h2>
+          <p class="sub">All across the Winston-Salem area. Pick your town and send the van.</p>
+          <form id="zip-check" autocomplete="off">
+            <label for="zip-input">Your ZIP code or town</label>
+            <input id="zip-input" type="text">
+            <button type="submit">Check</button>
+          </form>
+          <p class="zip-result" id="zip-result" aria-live="polite">Yes, Rod comes to Winston-Salem.</p>
+          <div class="towns" id="town-chips">
+            <button type="button" data-town="Winston-Salem" aria-pressed="true">Winston-Salem</button>
+            <button type="button" data-town="Clemmons" aria-pressed="false">Clemmons</button>
+            <button type="button" data-town="Kernersville" aria-pressed="false">Kernersville</button>
+            <button type="button" data-town="Lewisville" aria-pressed="false">Lewisville</button>
+            <button type="button" data-town="Pfafftown" aria-pressed="false">Pfafftown</button>
+            <button type="button" data-town="Rural Hall" aria-pressed="false">Rural Hall</button>
+            <button type="button" data-town="King" aria-pressed="false">King</button>
+            <button type="button" data-town="Tobaccoville" aria-pressed="false">Tobaccoville</button>
+            <button type="button" data-town="Walkertown" aria-pressed="false">Walkertown</button>
+            <button type="button" data-town="Germanton" aria-pressed="false">Germanton</button>
+            <button type="button" data-town="Bermuda Run" aria-pressed="false">Bermuda Run</button>
+            <button type="button" data-town="Advance" aria-pressed="false">Advance</button>
+            <button type="button" data-town="Wallburg" aria-pressed="false">Wallburg</button>
+          </div>
+        </div>
+        <div class="map-side">
+          <div id="coverage-map" role="region" aria-label="Map of the Affordable Appliance Repair service area"></div>
+          <p class="map-note">Approximate service area. Just outside the line? Give Rod a call anyway. He'll let you know.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Final call to action ===== -->
+    <section class="cta">
+      <div class="wrap">
+        <h2>Call Rod before you buy new.</h2>
+        <a class="panel" href="tel:+13363456125">336-345-6125</a>
+        <a class="save-link" href="rod-coty.vcf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4 0-8 2-8 5v1h11.500a6 6 0 0 1 1-5.200A13 13 0 0 0 10 14zm9 0h-2v3h-3v2h3v3h2v-3h3v-2h-3z"/></svg>Save Rod's number for later</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Affordable Appliance Repair</strong><br>Quality Work at Reasonable Rates</p>
+      <p>Winston-Salem, NC, since 2019<br><a href="https://www.yelp.com/biz/affordable-appliance-repair-winston-salem-2" target="_blank" rel="noopener">Find us on Yelp</a></p>
+      <p>Mon to Fri 8:30 AM to 5:30 PM<br>Sat 8:30 AM to 11:00 AM, Sun closed</p>
+    </div>
+    <p class="wrap copyright">© <span id="year">2026</span> Affordable Appliance Repair</p>
+  </footer>
+
+  <!-- Sticky call bar, phones only -->
+  <a href="tel:+13363456125" class="mobile-call"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Tap to call Rod</a>
+
+  <script>
+    // "Open now" badge, always using Winston-Salem (Eastern) time.
+    // Hours: [open, close] in minutes after midnight. 0 = Sunday.
+    (function () {
+      var hours = { 1: [510, 1050], 2: [510, 1050], 3: [510, 1050], 4: [510, 1050], 5: [510, 1050], 6: [510, 660] };
+      var names = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+      var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false }).formatToParts(new Date());
+      var get = function (t) { return parts.find(function (p) { return p.type === t; }).value; };
+      var day = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].indexOf(get('weekday'));
+      var now = (parseInt(get('hour'), 10) % 24) * 60 + parseInt(get('minute'), 10);
+      var fmt = function (m) { var h = Math.floor(m / 60), mm = m % 60, ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12; return h + ':' + (mm < 10 ? '0' : '') + mm + ' ' + ap; };
+      var el = document.getElementById('open-status');
+      var today = hours[day];
+      if (today && now >= today[0] && now < today[1]) {
+        el.textContent = 'Open now until ' + fmt(today[1]);
+        return;
+      }
+      // Find the next opening time
+      for (var i = 0; i < 7; i++) {
+        var d = (day + i) % 7, h = hours[d];
+        if (!h || (i === 0 && now >= h[0])) continue;
+        var when = i === 0 ? 'today' : (i === 1 ? 'tomorrow' : names[d]);
+        el.textContent = 'Closed now. Opens ' + when + ' at ' + fmt(h[0]);
+        return;
+      }
+    })();
+  </script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="routes.js?v=7"></script>
+  <script src="main.js?v=7"></script>
+</body>
+</html>
