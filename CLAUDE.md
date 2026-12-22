@@ -12,7 +12,7 @@ Read this first, then follow it.
 Both designs are in `main` so they can be compared side by side:
 - **v1**, the first design, is the main site: files in the repo root, at https://h2coty.github.io/affordable-appliance-repair/. Also saved as the git tag `v1`.
 - **v2**, the redesign built around Rod's real van, is in the `v2/` folder, at https://h2coty.github.io/affordable-appliance-repair/v2/. **Edit v2 there.** The old `v2` branch was only used to build it.
-- To make v2 the main site: move the files in `v2/` over the ones in the root, remove the `noindex` line from `index.html`, refresh `share-card.png`, and bump `?v=`. Ask first.
+- To make v2 the main site: move the files in `v2/` over the ones in the root, remove the `noindex` line from `index.html`, take `v2/` out of its `og:` addresses, and bump `?v=`. Ask first.
 - Business facts (hours, phone, reviews) are in both versions. Change both.
 
 ## Files
@@ -76,4 +76,4 @@ Off-site, planned with Rod after Christmas: claim his Google Business Profile, l
 - `images/favicon.svg` is the tab icon (dark green "A" on the logo's light green, matching the logo). `images/apple-touch-icon.png` (180x180) is the phone home-screen version.
 - `images/share-card.png` (1200x630) is the preview card shown when the link is texted or shared. The `og:` tags in `<head>` point to it by full URL. **Update those URLs if the site moves to a custom domain.**
 - To regenerate: edit `images/source/og-card.html` or `icon.html`, then screenshot with headless Edge (`--window-size=1200,630` for the card). Headless Edge won't make a window narrower than about 500px, so render the icon at 512x512 and scale it down.
-- `share-card.png` still shows the v1 look. Refresh it to match v2 when v2 goes live.
+- v2 has its own preview card, `v2/images/share-card.png`, made from `images/source/og-card-v2.html`. Its `og:` tags point to the `/v2/` address.
